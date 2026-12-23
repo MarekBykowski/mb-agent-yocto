@@ -6,7 +6,7 @@ project has in common, whatever the machine (FVP, R-Car, ...). A machine layer
 machine's facts.
 
 ```
-base           explain, teach, learn, recap, what-next, review-commit, ...
+base           explain, teach, recap, what-next, review-commit, ...
  └─ yocto      diagnose, bsp-sources, teach bitbake, review rules for U-Boot, TF-A, Yocto layers
      ├─ fvp    Project facts, boot chain, start, boot-log, machine-options, teach u-boot
      └─ ...    another machine: its own facts and skills
